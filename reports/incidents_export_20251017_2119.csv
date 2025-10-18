@@ -1,0 +1,3 @@
+ID,Título,Descripción,Estado,Prioridad,Creado,Actualizado,Reportado por,Tiempo Resolución (h)
+2,Error en login usuarios,Clientes no pueden accesar después de actualización,Abierto,Alta,2025-10-17T21:05:29.688388,2025-10-17T21:05:29.688388,admin,
+1,Falla en sistema de transferencias bancarias,Los clientes no pueden realizar transferencias mayores a $1000.,Abierto,Alta,2025-10-17T20:17:04.272506,2025-10-17T20:17:04.272506,admin,
